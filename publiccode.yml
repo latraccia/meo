@@ -1,8 +1,8 @@
-# This repository adheres to the publiccode.yml standard by including this 
+# This repository adheres to the publiccode.yml standard by including this
 # metadata file that makes public software easily discoverable.
-# More info at https://github.com/italia/publiccode.yml
+# More info at https://github.com/publiccodeyml/publiccode.yml
 
-publiccodeYmlVersion: '0.2'
+publiccodeYmlVersion: '0'
 applicationSuite: Suite PA Modulo MEO
 categories:
   - productivity-suite
@@ -59,7 +59,6 @@ description:
 
         Pagamento
       - 'Stampe : Estrazioni in vari formati dei dati, con modalità parametriche'
-    genericName: Gestione Albi Medici e Odontoiatri
     longDescription: |
       # Gestione Albi Ordini Professionali
 
@@ -77,7 +76,7 @@ description:
 
 
 
-      Supporta tutte le attività gestionali e amministrative dell’Ordine,
+      Supporta tutte le attività gestionali e amministrative dell'Ordine,
 
 
 
@@ -152,38 +151,18 @@ description:
 
 
       uniformità gestionale.
-    shortDescription: |-
-      E' un sistema Informatico di Gestione degli Albi dei Medici Chirurghi
-
-
-
-      edegli Odontoiatri . Supporta tutte le attività gestionali e
-
-
-
-      amministrative.
+    shortDescription: >-
+      E' un sistema Informatico di Gestione degli Albi dei Medici Chirurghi e
+      degli Odontoiatri. Supporta tutte le attivita gestionali e amministrative.
 developmentStatus: stable
 intendedAudience:
   countries:
-    - it
+    - IT
   scope:
     - government
-it:
-  conforme:
-    gdpr: true
-    lineeGuidaDesign: true
-    misureMinimeSicurezza: true
-    modelloInteroperabilita: true
-  countryExtensionVersion: '0.2'
-  piattaforme:
-    anpr: true
-    cie: true
-    pagopa: true
-    spid: true
 legal:
   license: EUPL-1.2
   mainCopyrightOwner: Cooperativa EDP La Traccia
-  repoOwner: Cooperativa EDP La Traccia
 localisation:
   availableLanguages:
     - it
